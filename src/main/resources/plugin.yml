@@ -1,0 +1,15 @@
+name: GiveYourHeart
+version: '1.0.1'
+main: com.forbium.giveYourHeart.GiveYourHeart
+api-version: '1.20.1'
+authors: [ Forbium ]
+commands:
+  heart:
+    description: "give hearts to another player"
+    usage: /<command> <player|target> <hp>
+  heartheir:
+    description: "who get your heart after your death in hardcore"
+    usage: /<command> <player>
+  gethearts:
+    description: "get hearts from players, that make you heir"
+    usage: /<command> <player>
